@@ -62,7 +62,7 @@ body {
   .mobile-menu {
     display: none;
     flex-direction: column;
-    gap: 4px;
+    gap: 12px;
   }
 
   .cards { flex-direction: column; }
